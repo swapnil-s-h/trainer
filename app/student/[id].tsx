@@ -5,13 +5,23 @@ import { students } from "../../constants/data";
 
 export default function StudentProfile() {
   const { id } = useLocalSearchParams();
-  const student = students.find(s => s.id == id);
+  const student = students.find((s) => String(s.id) === String(id));
+
+  if (!student) {
+    return (
+      <View style={{ flex: 1 }}>
+        <PageHeader title="Student Profile" />
+        <View>
+          <Text style={styles.notFoundText}>Student not found</Text>
+        </View>
+      </View>
+    );
+  }
 
   return (
     <View style={{ flex: 1 }}>
-
       {/* Top header with back button */}
-      <PageHeader title="Student Profile" backToHome />
+      <PageHeader title="Student Profile" />
 
       <View style={styles.container}>
         <View style={styles.header} />
@@ -33,7 +43,6 @@ export default function StudentProfile() {
           <Text>Performance: Good</Text>
         </View>
       </View>
-
     </View>
   );
 }
@@ -66,6 +75,12 @@ const styles = StyleSheet.create({
     paddingVertical: 6,
     borderRadius: 20,
     marginTop: 8,
+  },
+
+  notFoundText: {
+    fontSize: 26,
+    fontWeight: 600,
+    color: "rgb(3, 3, 140)",
   },
 
   badgeText: { color: "#fff", fontWeight: "bold" },

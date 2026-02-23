@@ -1,5 +1,5 @@
-import { Drawer } from "expo-router/drawer";
 import { Ionicons } from "@expo/vector-icons";
+import { Drawer } from "expo-router/drawer";
 import { ThemeProvider } from "../context/ThemeContext";
 
 export default function Layout() {
@@ -12,7 +12,6 @@ export default function Layout() {
           drawerLabelStyle: { marginLeft: -10, fontSize: 15 },
         }}
       >
-        {/* Bottom Tabs Entry */}
         <Drawer.Screen
           name="(tabs)"
           options={{
@@ -24,7 +23,7 @@ export default function Layout() {
         />
 
         <Drawer.Screen
-          name="student/session"
+          name="session"
           options={{
             title: "Session Attendance",
             drawerIcon: ({ color, size }) => (
@@ -34,27 +33,35 @@ export default function Layout() {
         />
 
         <Drawer.Screen
-          name="student/verification"
+          name="verification"
           options={{
             title: "Verification",
             drawerIcon: ({ color, size }) => (
-              <Ionicons name="shield-checkmark-outline" size={size} color={color} />
+              <Ionicons
+                name="shield-checkmark-outline"
+                size={size}
+                color={color}
+              />
             ),
           }}
         />
 
         <Drawer.Screen
-          name="student/materials"
+          name="materials"
           options={{
             title: "Materials",
             drawerIcon: ({ color, size }) => (
-              <Ionicons name="document-text-outline" size={size} color={color} />
+              <Ionicons
+                name="document-text-outline"
+                size={size}
+                color={color}
+              />
             ),
           }}
         />
 
         <Drawer.Screen
-          name="student/pastSessions"
+          name="pastSessions"
           options={{
             title: "Past Sessions",
             drawerIcon: ({ color, size }) => (
@@ -64,7 +71,7 @@ export default function Layout() {
         />
 
         <Drawer.Screen
-          name="student/scores"
+          name="scores"
           options={{
             title: "Test Scores",
             drawerIcon: ({ color, size }) => (
@@ -74,7 +81,7 @@ export default function Layout() {
         />
 
         <Drawer.Screen
-          name="student/studentSearch"
+          name="studentSearch"
           options={{
             title: "Student Search",
             drawerIcon: ({ color, size }) => (
@@ -82,7 +89,6 @@ export default function Layout() {
             ),
           }}
         />
-
       </Drawer>
     </ThemeProvider>
   );
