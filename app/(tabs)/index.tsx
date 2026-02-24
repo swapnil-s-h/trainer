@@ -24,7 +24,7 @@ export default function Dashboard() {
   if (loading) {
     return (
       <View style={styles.loaderContainer}>
-        <ActivityIndicator size="large" color="#4A90E2" />
+        <ActivityIndicator size="large" color="#0A1628" />
       </View>
     );
   }
@@ -45,16 +45,13 @@ export default function Dashboard() {
       </View>
 
       {/* 🔹 HEADER GRADIENT */}
-      <LinearGradient
-        colors={["#4A90E2", "#357ABD"]}
-        style={styles.header}
-      >
+      <LinearGradient colors={["#0A1628", "#1B3461"]} style={styles.header}>
         <Text style={styles.headerText}>Trainer Dashboard</Text>
       </LinearGradient>
 
       {/* 🔹 TODAY TRAINING CARD */}
       <View style={styles.card}>
-        <Ionicons name="calendar" size={28} color="#4A90E2" />
+        <Ionicons name="calendar" size={28} color="#0A1628" />
         <Text style={styles.cardTitle}>Today's Training</Text>
         <Text>Fire Safety Training</Text>
         <Text>Warehouse Safety Drill</Text>
@@ -85,11 +82,12 @@ const styles = StyleSheet.create({
   },
 
   topBar: {
-    backgroundColor: "#4A90E2",
+    backgroundColor: "#0A1628",
     flexDirection: "row",
     justifyContent: "space-between",
     alignItems: "center",
-    padding: 15,
+    paddingHorizontal: 15,
+    paddingTop: 40,
   },
 
   appTitle: {

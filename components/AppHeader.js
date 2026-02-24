@@ -1,5 +1,5 @@
-import { View, Text, StyleSheet, Pressable } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
+import { Pressable, StyleSheet, Text, View } from "react-native";
 
 export default function AppHeader({ onSearch }) {
   return (
@@ -17,7 +17,7 @@ export default function AppHeader({ onSearch }) {
 
 const styles = StyleSheet.create({
   header: {
-    backgroundColor: "#4A90E2",
+    backgroundColor: "#0A1628",
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",

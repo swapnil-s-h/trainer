@@ -4,9 +4,9 @@ import PageHeader from "../components/PageHeader";
 import { students } from "../constants/data";
 
 export default function Verification() {
-  const verified = students.filter(s => s.category === "verified");
-  const mismatch = students.filter(s => s.category === "mismatch");
-  const location = students.filter(s => s.category === "location");
+  const verified = students.filter((s) => s.category === "verified");
+  const mismatch = students.filter((s) => s.category === "mismatch");
+  const location = students.filter((s) => s.category === "location");
 
   const Category = ({ title, data, color, icon }) => (
     <View style={styles.card}>
@@ -15,9 +15,9 @@ export default function Verification() {
         <Text style={[styles.title, { color }]}>{title}</Text>
       </View>
 
-      {data.map(student => (
+      {data.map((student) => (
         <View key={student.id} style={styles.studentRow}>
-          <Ionicons name="person-circle" size={38} color="#4A90E2" />
+          <Ionicons name="person-circle" size={38} color="#1B3461" />
           <Text style={styles.name}>{student.name}</Text>
         </View>
       ))}
@@ -29,9 +29,24 @@ export default function Verification() {
       <PageHeader title="Verification" />
 
       <View style={styles.container}>
-        <Category title="Verified Students" data={verified} color="green" icon="checkmark-circle" />
-        <Category title="Face Mismatch" data={mismatch} color="orange" icon="alert-circle" />
-        <Category title="Outside Campus" data={location} color="red" icon="close-circle" />
+        <Category
+          title="Verified Students"
+          data={verified}
+          color="green"
+          icon="checkmark-circle"
+        />
+        <Category
+          title="Face Mismatch"
+          data={mismatch}
+          color="orange"
+          icon="alert-circle"
+        />
+        <Category
+          title="Outside Campus"
+          data={location}
+          color="red"
+          icon="close-circle"
+        />
       </View>
     </View>
   );

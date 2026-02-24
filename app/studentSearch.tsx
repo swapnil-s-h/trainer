@@ -17,12 +17,12 @@ export default function StudentSearch() {
   const [recent, setRecent] = useState<any[]>([]);
 
   const filtered = students.filter((s) =>
-    s.name.toLowerCase().includes(query.toLowerCase())
+    s.name.toLowerCase().includes(query.toLowerCase()),
   );
 
   const openProfile = (student) => {
     setRecent((prev) =>
-      [student, ...prev.filter((p) => p.id !== student.id)].slice(0, 3)
+      [student, ...prev.filter((p) => p.id !== student.id)].slice(0, 3),
     );
     router.push(`/student/${student.id}`);
   };
@@ -62,7 +62,7 @@ export default function StudentSearch() {
         keyExtractor={(item) => item.id.toString()}
         renderItem={({ item }) => (
           <Pressable style={styles.card} onPress={() => openProfile(item)}>
-            <Ionicons name="person-circle" size={42} color="#4A90E2" />
+            <Ionicons name="person-circle" size={42} color="#1B3461" />
             <View style={{ marginLeft: 12 }}>
               <Text style={styles.name}>{item.name}</Text>
               <Text style={styles.meta}>Tap to view profile</Text>

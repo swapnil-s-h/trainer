@@ -8,7 +8,7 @@ export default function Layout() {
       <Drawer
         screenOptions={{
           headerShown: false,
-          drawerActiveTintColor: "#4A90E2",
+          drawerActiveTintColor: "#0A1628",
           drawerLabelStyle: { marginLeft: -10, fontSize: 15 },
         }}
       >

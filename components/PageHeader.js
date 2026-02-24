@@ -1,17 +1,17 @@
-import { View, Text, Pressable, StyleSheet } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { useNavigation } from "expo-router";
+import { Pressable, StyleSheet, Text, View } from "react-native";
 
 export default function PageHeader({ title }) {
   const navigation = useNavigation();
 
-const handleBack = () => {
-  if (navigation.canGoBack()) {
-    navigation.goBack();
-  } else {
-    navigation.navigate("(tabs)");
-  }
-};
+  const handleBack = () => {
+    if (navigation.canGoBack()) {
+      navigation.goBack();
+    } else {
+      navigation.navigate("(tabs)");
+    }
+  };
 
   return (
     <View style={styles.header}>
@@ -28,11 +28,12 @@ const handleBack = () => {
 
 const styles = StyleSheet.create({
   header: {
-    backgroundColor: "#4A90E2",
+    backgroundColor: "#0A1628",
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
     padding: 15,
+    paddingTop: 60,
   },
   title: { color: "white", fontSize: 18, fontWeight: "bold" },
 });

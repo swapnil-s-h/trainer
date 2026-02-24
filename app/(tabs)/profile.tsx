@@ -1,4 +1,4 @@
-import { View, Text, Image, StyleSheet } from "react-native";
+import { Image, StyleSheet, Text, View } from "react-native";
 
 export default function Profile() {
   return (
@@ -6,7 +6,7 @@ export default function Profile() {
       <View style={styles.header} />
 
       <Image
-        source={{ uri: "https://i.pravatar.cc/150" }}
+        source={require("../../assets/images/profile-logo.png")}
         style={styles.avatar}
       />
 
@@ -23,28 +23,28 @@ export default function Profile() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex:1, alignItems:"center", backgroundColor:"#f2f4f7" },
+  container: { flex: 1, alignItems: "center", backgroundColor: "#f2f4f7" },
   header: {
-    width:"100%",
-    height:120,
-    backgroundColor:"#4A90E2",
-    borderBottomLeftRadius:30,
-    borderBottomRightRadius:30,
+    width: "100%",
+    height: 120,
+    backgroundColor: "#203e75",
+    borderBottomLeftRadius: 30,
+    borderBottomRightRadius: 30,
   },
-  avatar:{
-    width:120,
-    height:120,
-    borderRadius:60,
-    marginTop:-60,
-    borderWidth:4,
-    borderColor:"#fff"
+  avatar: {
+    width: 120,
+    height: 120,
+    borderRadius: 60,
+    marginTop: -60,
+    borderWidth: 4,
+    borderColor: "#0A1628",
   },
-  name:{ fontSize:22, fontWeight:"bold", marginTop:10 },
-  role:{ color:"#666", marginBottom:20 },
-  card:{
-    backgroundColor:"#fff",
-    padding:20,
-    borderRadius:16,
-    width:"85%",
-  }
+  name: { fontSize: 22, fontWeight: "bold", marginTop: 10 },
+  role: { color: "#666", marginBottom: 20 },
+  card: {
+    backgroundColor: "#fff",
+    padding: 20,
+    borderRadius: 16,
+    width: "85%",
+  },
 });
